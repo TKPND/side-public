@@ -28,7 +28,7 @@ v412-ml = [
     "accelerate>=1.13.0",
     "huggingface-hub>=1.17.0",
     "scikit-learn>=1.8,<2",
-    "torch>=2.12.0",
+    "torch>=2.13.0",
     "transformers>=5.10.2",
 ]
 
